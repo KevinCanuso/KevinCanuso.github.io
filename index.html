@@ -1,0 +1,298 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Kevin Canuso | Portfolio</title>
+  <meta name="description" content="Portfolio of Kevin Canuso, BBA in Computer Information Systems with a Cybersecurity Management concentration at James Madison University.">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to main content</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="#about">Kevin Canuso</a>
+      <nav aria-label="Main">
+        <ul class="nav-list">
+          <li><a href="#about">About</a></li>
+          <li><a href="#portfolio">AI Portfolio</a></li>
+          <li><a href="#takeaways">Takeaways</a></li>
+          <li><a href="#cybersecurity">Cybersecurity</a></li>
+          <li><a href="#experience">Experience</a></li>
+          <li><a href="#skills">Skills</a></li>
+          <li><a href="#leadership">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+
+    <!-- 1. HOME / ABOUT -->
+    <section id="about" class="hero" aria-labelledby="about-heading">
+      <div class="container">
+        <h1 id="about-heading">Kevin Canuso</h1>
+        <p class="tagline">Cybersecurity Management &bull; IT Automation &bull; AI</p>
+
+        <div class="about-grid">
+          <div class="about-text">
+            <h2>About</h2>
+            <p>I'm a senior at James Madison University studying Computer Information Systems with a concentration in Cybersecurity Management. Through my internships at Merck and Siemens Healthineers, I've gained experience in IT automation, data analytics, and business technology. I'm interested in pursuing a career in cybersecurity and using technology to solve real-world business problems.</p>
+          </div>
+
+          <div class="about-facts">
+            <h2>Education</h2>
+            <dl>
+              <dt>Degree</dt>
+              <dd>BBA, Computer Information Systems</dd>
+              <dt>Concentration</dt>
+              <dd>Cybersecurity Management</dd>
+              <dt>School</dt>
+              <dd>James Madison University</dd>
+              <dt>Expected graduation</dt>
+              <dd>May 2027</dd>
+              <dt>GPA</dt>
+              <dd>3.36, Dean's List (3 semesters)</dd>
+            </dl>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 2. CIS 498 AI PORTFOLIO (cards built by script.js from portfolio-data.js) -->
+    <section id="portfolio" class="section section-gray" aria-labelledby="portfolio-heading">
+      <div class="container">
+        <h2 id="portfolio-heading">CIS 498 AI Portfolio</h2>
+        <p class="section-intro">Nine assignments and labs from CIS 498, AI for Business, at James Madison University. Each card links to the work itself, and the larger projects also include a short note on how they were made.</p>
+
+        <div id="portfolio-grid" class="card-grid">
+          <noscript><p>Turn on JavaScript to view the portfolio cards.</p></noscript>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- TAKEAWAYS -->
+    <section id="takeaways" class="section" aria-labelledby="takeaways-heading">
+      <div class="container">
+        <h2 id="takeaways-heading">Takeaways</h2>
+        <p>My three takeaways come from the A2 AI Adoption Study, Lab 4, and the Lab 6 Alert Tracker. Each one has its artifact and a short how-made note above. <a href="takeaways.pdf">Read my three key takeaways (PDF)</a>.</p>
+      </div>
+    </section>
+
+    <!-- 3. CYBERSECURITY PROJECTS -->
+    <section id="cybersecurity" class="section" aria-labelledby="cyber-heading">
+      <div class="container">
+        <h2 id="cyber-heading">Cybersecurity Projects</h2>
+
+        <article class="panel">
+          <img class="panel-image" src="images/cybersecurity-lab.png" alt="Isolated VirtualBox lab: a Windows 7 virtual machine beside a Kali Linux terminal running a Meterpreter session that lists target processes and dumps captured keystrokes reading &quot;hello world.&quot;" loading="lazy">
+          <div class="panel-body">
+            <h3>Cybersecurity Virtual Lab — Exploitation &amp; Keylogger Analysis</h3>
+            <p class="meta">CIS 425 Defensive Cybersecurity &middot; Team project &middot; James Madison University &middot; Separate from CIS 498 coursework</p>
+            <p class="meta"><strong>Tools:</strong> Kali Linux, Windows 7, Oracle VirtualBox, Metasploit Framework, Meterpreter</p>
+            <p>Our team presented a controlled lab demonstration of how keyloggers work and how organizations can defend against them.</p>
+            <ul>
+              <li>Controlled VirtualBox environment on an internal network, with Kali Linux as the attacker and a Windows 7 virtual machine as the target</li>
+              <li>Metasploit exploit used to open a Meterpreter session on the Windows 7 machine</li>
+              <li>Meterpreter session migrated into explorer.exe to access desktop input events</li>
+              <li>Controlled keystroke capture of test input using keyscan_start and keyscan_dump</li>
+              <li>Defensive lessons: patch management, endpoint detection and response (EDR), least privilege access, and multifactor authentication</li>
+            </ul>
+            <p class="panel-links"><a class="button" href="artifacts/Cybersecurity_Virtual_Lab.pdf">View Project PDF</a></p>
+          </div>
+        </article>
+
+        <article class="panel">
+          <img class="panel-image" src="images/crosswalk-table.png" alt="Crosswalk table mapping NIST CSF 2.0 categories GV.OC through GV.SC to HIPAA citations marked Required or Addressable, ISO Annex A controls, a High, Medium, or Low confidence rating, and a short clarification." loading="lazy">
+          <div class="panel-body">
+            <h3>Healthcare Cybersecurity Control Crosswalk &mdash; NIST CSF 2.0, HIPAA, and ISO 27001:2022</h3>
+            <p class="meta">Governance, Risk &amp; Compliance (GRC) &middot; Individual project &middot; James Madison University &middot; Separate from CIS 498 coursework</p>
+            <p class="meta"><strong>Tools:</strong> Excel, NIST CSF 2.0, HIPAA Security Rule (45 CFR 164), ISO 27001:2022 Annex A</p>
+            <p>A control mapping for a fictional healthcare clinic, built to learn how security frameworks and regulations relate to each other, and where one says less than the others.</p>
+            <ul>
+              <li>Mapped all 22 NIST CSF 2.0 categories to HIPAA Security Rule citations (marked Required or Addressable) and ISO 27001:2022 Annex A controls</li>
+              <li>Rated each mapping High, Medium, or Low confidence (9 High, 10 Medium, 3 Low) and wrote a plain-English note on each gap</li>
+              <li>Examples of gaps: HIPAA does not mention MFA, does not require a full asset inventory, and does not explicitly require continuous monitoring</li>
+              <li>Built from three reference tabs (CSF categories, HIPAA citations, ISO controls) so every mapping can be traced to its source</li>
+            </ul>
+            <p class="panel-links"><a class="button" href="crosswalk.html">View the crosswalk</a> <a class="button button-outline" href="artifacts/Healthcare_Cybersecurity_Control_Crosswalk.xlsx" download>Download Excel</a> <a class="button button-outline" href="https://github.com/KevinCanuso/security-control-crosswalk" target="_blank" rel="noopener noreferrer">View on GitHub</a></p>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- 4. PROFESSIONAL EXPERIENCE (from resume only) -->
+    <section id="experience" class="section section-gray" aria-labelledby="experience-heading">
+      <div class="container">
+        <h2 id="experience-heading">Professional Experience</h2>
+
+        <div class="experience-list">
+          <article class="panel experience-item">
+            <div class="panel-body">
+              <h3>Business Enablement Intern</h3>
+              <p class="meta">Merck &amp; Co. &middot; Upper Gwynedd, PA &middot; 06/2026 &ndash; 08/2026</p>
+              <ul>
+                <li>Developed a Python tool for regulated documents that cut a 6&ndash;8 hour process to under one minute</li>
+                <li>Built a multi-level validation system to identify source and reference-file inconsistencies</li>
+                <li>Implemented automated change detection, audit trails, and validation reporting</li>
+                <li>Built a Microsoft Copilot agent to flag document discrepancies for review</li>
+                <li>Presented automation solutions and project findings to business teams and senior management</li>
+              </ul>
+            </div>
+          </article>
+
+          <article class="panel experience-item">
+            <div class="panel-body">
+              <h3>Digital &amp; Automation Intern</h3>
+              <p class="meta">Siemens Healthineers &middot; Malvern, PA &middot; 06/2025 &ndash; 08/2025</p>
+              <ul>
+                <li>Automated reporting workflows using Power Automate, reducing manual workload by 90%</li>
+                <li>Implemented database access controls, preventing unauthorized edits and reducing errors by 60%</li>
+                <li>Developed a Power BI dashboard tracking product usage across 1,000+ customers</li>
+                <li>Migrated 300+ customer records using SQL and built forms that reduced entry time by 40%</li>
+                <li>Presented project outcomes to senior D&amp;A management and at a company poster session</li>
+              </ul>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. TECHNICAL SKILLS -->
+    <section id="skills" class="section" aria-labelledby="skills-heading">
+      <div class="container">
+        <h2 id="skills-heading">Technical Skills</h2>
+
+        <div class="skills-grid">
+          <div class="skill-group">
+            <h3>Risk &amp; Controls</h3>
+            <ul>
+              <li>NIST CSF 2.0</li>
+              <li>HIPAA</li>
+              <li>ISO 27001:2022</li>
+              <li>Access Controls</li>
+              <li>Control Mapping</li>
+            </ul>
+          </div>
+          <div class="skill-group">
+            <h3>Cybersecurity Tools</h3>
+            <ul>
+              <li>Kali Linux</li>
+              <li>Metasploit Framework</li>
+              <li>Wireshark</li>
+              <li>Metasploit payloads (reverse TCP shell, keylogger) in a lab environment</li>
+            </ul>
+          </div>
+          <div class="skill-group">
+            <h3>Network Security</h3>
+            <ul>
+              <li>System Hardening</li>
+              <li>System &amp; Application Patching</li>
+              <li>TCP/IP</li>
+              <li>Cisco Packet Tracer</li>
+            </ul>
+          </div>
+          <div class="skill-group">
+            <h3>Platforms</h3>
+            <ul>
+              <li>AWS EC2</li>
+              <li>Linux</li>
+              <li>Windows</li>
+              <li>VirtualBox</li>
+            </ul>
+          </div>
+          <div class="skill-group">
+            <h3>Automation</h3>
+            <ul>
+              <li>Python Scripting</li>
+              <li>Power Automate</li>
+              <li>Excel Automation</li>
+            </ul>
+          </div>
+          <div class="skill-group">
+            <h3>Programming</h3>
+            <ul>
+              <li>Python</li>
+              <li>Java</li>
+              <li>SQL</li>
+            </ul>
+          </div>
+          <div class="skill-group">
+            <h3>Data Analytics</h3>
+            <ul>
+              <li>Power BI</li>
+              <li>Excel</li>
+              <li>Microsoft Access</li>
+              <li>pandas</li>
+              <li>openpyxl</li>
+            </ul>
+          </div>
+          <div class="skill-group">
+            <h3>AI Tools</h3>
+            <ul>
+              <li>Claude (Projects, Skills, Cowork)</li>
+              <li>ChatGPT</li>
+              <li>Microsoft Copilot Agents</li>
+              <li>AgentMail</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 6. LEADERSHIP & CONTACT -->
+    <section id="leadership" class="section section-gray" aria-labelledby="leadership-heading">
+      <div class="container">
+        <h2 id="leadership-heading">Leadership &amp; Contact</h2>
+
+        <div class="leadership-grid">
+          <article class="panel">
+            <div class="panel-body">
+              <h3>President, Pi Kappa Alpha</h3>
+              <p class="meta">11/2025 &ndash; 12/2026</p>
+              <ul>
+                <li>Led a 100+ member chapter, overseeing executive board operations and chapter goals</li>
+                <li>Represented the chapter to university, alumni, national leadership, and advisors</li>
+              </ul>
+            </div>
+          </article>
+
+          <article class="panel">
+            <div class="panel-body">
+              <h3>Member, Association for Information Systems</h3>
+              <p class="meta">09/2025 &ndash; Present</p>
+            </div>
+          </article>
+
+          <article class="panel contact-panel">
+            <div class="panel-body">
+              <h3>Contact</h3>
+              <ul class="contact-list">
+                <li><strong>Email:</strong> <a href="mailto:KevinCanuso@gmail.com">KevinCanuso@gmail.com</a></li>
+                <li><strong>LinkedIn:</strong> <a href="https://www.linkedin.com/in/kevincanuso" target="_blank" rel="noopener noreferrer">linkedin.com/in/kevincanuso</a></li>
+              </ul>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>Kevin Canuso</p>
+      <p>
+        <a href="mailto:KevinCanuso@gmail.com">KevinCanuso@gmail.com</a>
+        <span aria-hidden="true">&middot;</span>
+        <a href="https://www.linkedin.com/in/kevincanuso" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+      </p>
+    </div>
+  </footer>
+
+  <script src="portfolio-data.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>

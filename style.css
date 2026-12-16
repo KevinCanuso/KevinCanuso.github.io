@@ -1,0 +1,466 @@
+/* Kevin Canuso Portfolio: navy, white, light gray. System fonts only. */
+
+:root {
+  --navy: #142238;
+  --navy-light: #24395a;
+  --white: #FFFFFF;
+  --gray: #E9F1F5;
+  --text: #1b2433;
+  --muted: #475467;
+  --border: #c9d6df;
+  --radius: 8px;
+  --header-height: 64px;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  font-size: 1rem;
+  line-height: 1.6;
+  color: var(--text);
+  background: var(--white);
+}
+
+h1, h2, h3, h4 {
+  line-height: 1.25;
+  color: var(--navy);
+  margin: 0 0 0.5rem;
+}
+
+p {
+  margin: 0 0 1rem;
+}
+
+a {
+  color: var(--navy);
+}
+
+a:focus-visible,
+.button:focus-visible {
+  outline: 3px solid #4a7bd0;
+  outline-offset: 2px;
+}
+
+.container {
+  max-width: 1120px;
+  margin: 0 auto;
+  padding: 0 16px;
+}
+
+/* Skip link */
+.skip-link {
+  position: absolute;
+  left: -9999px;
+  top: 0;
+  background: var(--white);
+  color: var(--navy);
+  padding: 0.5rem 1rem;
+  z-index: 100;
+}
+
+.skip-link:focus {
+  left: 16px;
+  top: 8px;
+}
+
+/* Header and navigation */
+.site-header {
+  position: sticky;
+  top: 0;
+  z-index: 50;
+  background: var(--navy);
+  color: var(--white);
+}
+
+.header-inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 0.5rem 1.5rem;
+  min-height: var(--header-height);
+  padding-top: 0.5rem;
+  padding-bottom: 0.5rem;
+}
+
+.brand {
+  color: var(--white);
+  font-weight: 700;
+  font-size: 1.15rem;
+  text-decoration: none;
+}
+
+.nav-list {
+  list-style: none;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.25rem 1.25rem;
+  margin: 0;
+  padding: 0;
+}
+
+.nav-list a {
+  color: var(--white);
+  text-decoration: none;
+  font-size: 0.95rem;
+  padding: 0.25rem 0;
+  border-bottom: 2px solid transparent;
+}
+
+.nav-list a:hover,
+.nav-list a:focus-visible {
+  border-bottom-color: var(--white);
+}
+
+section[id] {
+  scroll-margin-top: calc(var(--header-height) + 8px);
+}
+
+/* Hero / About */
+.hero {
+  background: var(--navy);
+  color: var(--white);
+  padding: 3rem 0 3.5rem;
+}
+
+.hero h1 {
+  color: var(--white);
+  font-size: 2.5rem;
+  margin-bottom: 0.25rem;
+}
+
+.tagline {
+  font-size: 1.15rem;
+  color: var(--gray);
+  margin-bottom: 2rem;
+}
+
+.about-grid {
+  display: grid;
+  grid-template-columns: 3fr 2fr;
+  gap: 2rem;
+}
+
+.about-text h2,
+.about-facts h2 {
+  color: var(--white);
+  font-size: 1.25rem;
+}
+
+.about-facts {
+  background: var(--navy-light);
+  border-radius: var(--radius);
+  padding: 1.25rem 1.5rem;
+}
+
+.about-facts dl {
+  margin: 0;
+  display: grid;
+  grid-template-columns: auto 1fr;
+  gap: 0.35rem 1rem;
+}
+
+.about-facts dt {
+  font-weight: 600;
+  color: var(--gray);
+}
+
+.about-facts dd {
+  margin: 0;
+}
+
+/* Sections */
+.section {
+  padding: 3.5rem 0;
+}
+
+.section-gray {
+  background: var(--gray);
+}
+
+.section h2 {
+  font-size: 1.75rem;
+}
+
+.section-intro {
+  color: var(--muted);
+  margin-bottom: 1.75rem;
+}
+
+/* Cards */
+.card-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1.5rem;
+}
+
+.card {
+  display: flex;
+  flex-direction: column;
+  background: var(--white);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  overflow: hidden;
+  scroll-margin-top: calc(var(--header-height) + 8px);
+}
+
+.card-image {
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  object-fit: contain;
+  background: var(--gray);
+  display: block;
+  border-bottom: 1px solid var(--border);
+}
+
+.card-body {
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+  padding: 1.25rem;
+}
+
+.card-title {
+  font-size: 1.1rem;
+}
+
+.card-meta {
+  font-size: 0.875rem;
+  color: var(--muted);
+  margin-bottom: 0.5rem;
+}
+
+.card-summary {
+  font-size: 0.95rem;
+}
+
+.card-tools {
+  font-size: 0.85rem;
+  color: var(--muted);
+}
+
+.card-links {
+  margin-top: auto;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  padding-top: 0.5rem;
+}
+
+.button {
+  display: inline-block;
+  background: var(--navy);
+  color: var(--white);
+  text-decoration: none;
+  font-size: 0.875rem;
+  font-weight: 600;
+  padding: 0.5rem 0.9rem;
+  border: 2px solid var(--navy);
+  border-radius: 6px;
+}
+
+.button:hover {
+  background: var(--navy-light);
+  border-color: var(--navy-light);
+}
+
+.button-outline {
+  background: var(--white);
+  color: var(--navy);
+}
+
+.button-outline:hover {
+  background: var(--gray);
+  color: var(--navy);
+  border-color: var(--navy);
+}
+
+/* Panels (cybersecurity, experience, leadership) */
+.panel {
+  background: var(--white);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  overflow: hidden;
+}
+
+.panel-body {
+  padding: 1.25rem 1.5rem;
+}
+
+.panel-body ul {
+  margin: 0;
+  padding-left: 1.25rem;
+}
+
+.panel-body li {
+  margin-bottom: 0.3rem;
+}
+
+.meta {
+  color: var(--muted);
+  font-size: 0.9rem;
+}
+
+#cybersecurity .panel {
+  display: grid;
+  grid-template-columns: 2fr 3fr;
+}
+
+#cybersecurity .panel + .panel {
+  margin-top: 1.5rem;
+}
+
+.panel-image {
+  min-height: 220px;
+  border-width: 0 1px 0 0;
+  border-style: solid;
+}
+
+img.panel-image {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  background: var(--gray);
+  border-color: var(--border);
+  display: block;
+}
+
+.panel-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  margin: 1rem 0 0;
+}
+
+.experience-list {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 1.5rem;
+}
+
+/* Skills */
+.skills-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+  gap: 1.25rem;
+}
+
+.skill-group {
+  background: var(--gray);
+  border-radius: var(--radius);
+  padding: 1.25rem;
+}
+
+.skill-group h3 {
+  font-size: 1rem;
+  padding-bottom: 0.5rem;
+  border-bottom: 2px solid var(--navy);
+  margin-bottom: 0.75rem;
+}
+
+.skill-group ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.skill-group li {
+  padding: 0.2rem 0;
+  font-size: 0.95rem;
+}
+
+/* Leadership & Contact */
+.leadership-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1.5rem;
+}
+
+.contact-list {
+  list-style: none;
+  padding: 0 !important;
+}
+
+.contact-list a {
+  word-break: break-word;
+}
+
+/* Footer */
+.site-footer {
+  background: var(--navy);
+  color: var(--white);
+  padding: 1.5rem 0;
+}
+
+.footer-inner {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 0.5rem 1rem;
+}
+
+.footer-inner p {
+  margin: 0;
+}
+
+.site-footer a {
+  color: var(--white);
+}
+
+/* Tablet */
+@media (max-width: 960px) {
+  .card-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .leadership-grid {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+
+/* Phone */
+@media (max-width: 700px) {
+  .site-header {
+    position: static;
+  }
+
+  section[id],
+  .card {
+    scroll-margin-top: 8px;
+  }
+
+  .hero {
+    padding: 2rem 0 2.5rem;
+  }
+
+  .hero h1 {
+    font-size: 2rem;
+  }
+
+  .about-grid,
+  .card-grid,
+  .experience-list,
+  .leadership-grid,
+  #cybersecurity .panel {
+    grid-template-columns: 1fr;
+  }
+
+  .panel-image {
+    border-width: 0 0 1px 0;
+    min-height: 160px;
+  }
+
+  .section {
+    padding: 2.5rem 0;
+  }
+}
